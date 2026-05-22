@@ -10,7 +10,8 @@ class BillAmountField extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return TextField(
+    return TextFormField(
+      initialValue: billAmount,
       decoration: const InputDecoration(
         border: OutlineInputBorder(),
         prefixIcon: Icon(Icons.attach_money),
